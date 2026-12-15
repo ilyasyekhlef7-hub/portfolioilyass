@@ -1384,6 +1384,11 @@
         <h4>Atelier 6 &mdash; NoSQL</h4><p>NoSQL workshop report.</p>
         <div class="mini-actions"><a class="btn btn-primary btn-sm" href="assets/M203/atelier6_NoSQL.pdf" target="_blank" rel="noopener">Open PDF</a><a class="btn btn-ghost btn-sm" href="assets/M203/atelier6_NoSQL.pdf" download>Download PDF</a></div>
       </div>
+      <div class="mini-card">
+        <div class="mini-top"><div class="mini-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="m21 15-5-5L5 21"/></svg></div><span class="mini-tag mono">NoSQL</span></div>
+        <h4>Atelier 7 &mdash; NoSQL</h4><p>NoSQL workshop pages.</p>
+        <div class="mini-actions"><a class="btn btn-primary btn-sm" href="assets/M203/atelier7-NOSQL/atelier1.jpeg" target="_blank" rel="noopener">Open page 1</a><a class="btn btn-ghost btn-sm" href="assets/M203/atelier7-NOSQL/atelier1.jpeg" download="Atelier7_NoSQL_page1.jpeg">Download page 1</a><a class="btn btn-ghost btn-sm" href="assets/M203/atelier7-NOSQL/atelier2.jpeg" download="Atelier7_NoSQL_page2.jpeg">Download page 2</a></div>
+      </div>
       <div class="ex-panel active">
       <div class="mini-card">
         <div class="mini-top">
