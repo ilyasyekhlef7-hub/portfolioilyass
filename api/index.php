@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en" data-theme="dark">
 <head>
 <meta charset="UTF-8">
@@ -1125,36 +1125,6 @@
         <button class="tab-btn active" data-tab="uml">UML</button>
         <button class="tab-btn" data-tab="figma">Figma</button>
       </div>
-      <div class="mini-card">
-        <div class="mini-top"><div class="mini-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg></div><span class="mini-tag mono">NoSQL</span></div>
-        <h4>Atelier 1 &mdash; NoSQL</h4><p>NoSQL workshop report.</p>
-        <div class="mini-actions"><a class="btn btn-primary btn-sm" href="assets/M203/Atelier%201%20NoSQL%20%E2%80%93%20Report.pdf" target="_blank" rel="noopener">Open PDF</a><a class="btn btn-ghost btn-sm" href="assets/M203/Atelier%201%20NoSQL%20%E2%80%93%20Report.pdf" download>Download PDF</a></div>
-      </div>
-      <div class="mini-card">
-        <div class="mini-top"><div class="mini-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg></div><span class="mini-tag mono">NoSQL</span></div>
-        <h4>Atelier 2 &mdash; NoSQL</h4><p>NoSQL workshop report.</p>
-        <div class="mini-actions"><a class="btn btn-primary btn-sm" href="assets/M203/Atelier%202%20NoSQL%20%E2%80%93%20Compte%20rendu.pdf" target="_blank" rel="noopener">Open PDF</a><a class="btn btn-ghost btn-sm" href="assets/M203/Atelier%202%20NoSQL%20%E2%80%93%20Compte%20rendu.pdf" download>Download PDF</a></div>
-      </div>
-      <div class="mini-card">
-        <div class="mini-top"><div class="mini-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg></div><span class="mini-tag mono">NoSQL</span></div>
-        <h4>Atelier 3 &mdash; NoSQL</h4><p>NoSQL workshop report.</p>
-        <div class="mini-actions"><a class="btn btn-primary btn-sm" href="assets/M203/atelier3_NoSQL%20%282%29.pdf" target="_blank" rel="noopener">Open PDF</a><a class="btn btn-ghost btn-sm" href="assets/M203/atelier3_NoSQL%20%282%29.pdf" download>Download PDF</a></div>
-      </div>
-      <div class="mini-card">
-        <div class="mini-top"><div class="mini-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg></div><span class="mini-tag mono">NoSQL</span></div>
-        <h4>Atelier 4 &mdash; NoSQL</h4><p>NoSQL workshop report.</p>
-        <div class="mini-actions"><a class="btn btn-primary btn-sm" href="assets/M203/atelier4_NoSQL.pdf" target="_blank" rel="noopener">Open PDF</a><a class="btn btn-ghost btn-sm" href="assets/M203/atelier4_NoSQL.pdf" download>Download PDF</a></div>
-      </div>
-      <div class="mini-card">
-        <div class="mini-top"><div class="mini-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg></div><span class="mini-tag mono">NoSQL</span></div>
-        <h4>Atelier 5 &mdash; NoSQL</h4><p>NoSQL workshop report.</p>
-        <div class="mini-actions"><a class="btn btn-primary btn-sm" href="assets/M203/atelier5_NoSQL.pdf" target="_blank" rel="noopener">Open PDF</a><a class="btn btn-ghost btn-sm" href="assets/M203/atelier5_NoSQL.pdf" download>Download PDF</a></div>
-      </div>
-      <div class="mini-card">
-        <div class="mini-top"><div class="mini-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg></div><span class="mini-tag mono">NoSQL</span></div>
-        <h4>Atelier 6 &mdash; NoSQL</h4><p>NoSQL workshop report.</p>
-        <div class="mini-actions"><a class="btn btn-primary btn-sm" href="assets/M203/atelier6_NoSQL.pdf" target="_blank" rel="noopener">Open PDF</a><a class="btn btn-ghost btn-sm" href="assets/M203/atelier6_NoSQL.pdf" download>Download PDF</a></div>
-      </div>
       <div class="ex-panel active" data-panel="uml">
 
 
@@ -1384,6 +1354,36 @@
     </div>
 
     <div class="module-panel" data-panel="m203">
+      <div class="mini-card">
+        <div class="mini-top"><div class="mini-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg></div><span class="mini-tag mono">NoSQL</span></div>
+        <h4>Atelier 1 &mdash; NoSQL</h4><p>NoSQL workshop report.</p>
+        <div class="mini-actions"><a class="btn btn-primary btn-sm" href="assets/M203/Atelier%201%20NoSQL%20%E2%80%93%20Report.pdf" target="_blank" rel="noopener">Open PDF</a><a class="btn btn-ghost btn-sm" href="assets/M203/Atelier%201%20NoSQL%20%E2%80%93%20Report.pdf" download>Download PDF</a></div>
+      </div>
+      <div class="mini-card">
+        <div class="mini-top"><div class="mini-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg></div><span class="mini-tag mono">NoSQL</span></div>
+        <h4>Atelier 2 &mdash; NoSQL</h4><p>NoSQL workshop report.</p>
+        <div class="mini-actions"><a class="btn btn-primary btn-sm" href="assets/M203/Atelier%202%20NoSQL%20%E2%80%93%20Compte%20rendu.pdf" target="_blank" rel="noopener">Open PDF</a><a class="btn btn-ghost btn-sm" href="assets/M203/Atelier%202%20NoSQL%20%E2%80%93%20Compte%20rendu.pdf" download>Download PDF</a></div>
+      </div>
+      <div class="mini-card">
+        <div class="mini-top"><div class="mini-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg></div><span class="mini-tag mono">NoSQL</span></div>
+        <h4>Atelier 3 &mdash; NoSQL</h4><p>NoSQL workshop report.</p>
+        <div class="mini-actions"><a class="btn btn-primary btn-sm" href="assets/M203/atelier3_NoSQL%20%282%29.pdf" target="_blank" rel="noopener">Open PDF</a><a class="btn btn-ghost btn-sm" href="assets/M203/atelier3_NoSQL%20%282%29.pdf" download>Download PDF</a></div>
+      </div>
+      <div class="mini-card">
+        <div class="mini-top"><div class="mini-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg></div><span class="mini-tag mono">NoSQL</span></div>
+        <h4>Atelier 4 &mdash; NoSQL</h4><p>NoSQL workshop report.</p>
+        <div class="mini-actions"><a class="btn btn-primary btn-sm" href="assets/M203/atelier4_NoSQL.pdf" target="_blank" rel="noopener">Open PDF</a><a class="btn btn-ghost btn-sm" href="assets/M203/atelier4_NoSQL.pdf" download>Download PDF</a></div>
+      </div>
+      <div class="mini-card">
+        <div class="mini-top"><div class="mini-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg></div><span class="mini-tag mono">NoSQL</span></div>
+        <h4>Atelier 5 &mdash; NoSQL</h4><p>NoSQL workshop report.</p>
+        <div class="mini-actions"><a class="btn btn-primary btn-sm" href="assets/M203/atelier5_NoSQL.pdf" target="_blank" rel="noopener">Open PDF</a><a class="btn btn-ghost btn-sm" href="assets/M203/atelier5_NoSQL.pdf" download>Download PDF</a></div>
+      </div>
+      <div class="mini-card">
+        <div class="mini-top"><div class="mini-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg></div><span class="mini-tag mono">NoSQL</span></div>
+        <h4>Atelier 6 &mdash; NoSQL</h4><p>NoSQL workshop report.</p>
+        <div class="mini-actions"><a class="btn btn-primary btn-sm" href="assets/M203/atelier6_NoSQL.pdf" target="_blank" rel="noopener">Open PDF</a><a class="btn btn-ghost btn-sm" href="assets/M203/atelier6_NoSQL.pdf" download>Download PDF</a></div>
+      </div>
       <div class="ex-panel active">
       <div class="mini-card">
         <div class="mini-top">
