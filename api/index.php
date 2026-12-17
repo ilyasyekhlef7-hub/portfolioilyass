@@ -1118,6 +1118,7 @@
       <button class="tab-btn active" data-tab="m201"><span class="tab-code">M201</span><span class="tab-sub">UML &amp; Figma</span></button>
       <button class="tab-btn" data-tab="m202"><span class="tab-code">M202</span><span class="tab-sub">Gantt/PERT, Git &amp; Agile</span></button>
       <button class="tab-btn" data-tab="m203"><span class="tab-code">M203</span><span class="tab-sub">SQL, MySQL &amp; NoSQL</span></button>
+      <button class="tab-btn" data-tab="m204"><span class="tab-code">M204</span><span class="tab-sub">JavaScript</span></button>
     </div>
 
     <div class="module-panel active" data-panel="m201">
@@ -1443,6 +1444,20 @@
         <h4>Atelier 7 &mdash; SQL</h4><p>SQL workshop report.</p>
         <div class="mini-actions"><a class="btn btn-primary btn-sm" href="assets/M203/atelier7.pdf" target="_blank" rel="noopener">Open PDF</a><a class="btn btn-ghost btn-sm" href="assets/M203/atelier7.pdf" download="Atelier_7.pdf">Download PDF</a></div>
       </div>
+      </div>
+    </div>
+
+    <div class="module-panel" data-panel="m204">
+      <div class="mini-card">
+        <div class="mini-top">
+          <div class="mini-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg></div>
+          <span class="mini-tag mono">JavaScript &middot; M204</span>
+        </div>
+        <h4>Atelier 1 &mdash; JavaScript</h4>
+        <p>JavaScript workshop report.</p>
+        <div class="mini-actions">
+          <a class="btn btn-primary btn-sm" href="assets/M204/Rapport%20Atelier%201%20JavaScript.pdf" download="Rapport_Atelier_1_JavaScript.pdf">Download Atelier 1 PDF</a>
+        </div>
       </div>
     </div>
 
