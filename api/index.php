@@ -555,6 +555,10 @@
   .module-tabs .tab-btn.active .tab-sub{color:var(--text-muted)}
   .sub-tabs{border-bottom:none;padding-bottom:0;margin-bottom:1.5rem;gap:.4rem}
   .sub-tabs .tab-btn{font-size:.82rem;padding:.42rem .95rem;font-family:var(--font-mono)}
+  .m204-panel{display:none}
+  .m204-panel.active{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.1rem}
+  @media(max-width:900px){.m204-panel.active{grid-template-columns:1fr 1fr}}
+  @media(max-width:560px){.m204-panel.active{grid-template-columns:1fr}}
   .mini-actions{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:.9rem}
   .project-actions{display:flex;gap:.7rem;flex-wrap:wrap;margin-top:1.4rem}
   .mini-card:hover{border-color:var(--blue-bright);transform:translateY(-3px);box-shadow:0 16px 34px -16px var(--blue-glow)}
@@ -1448,6 +1452,12 @@
     </div>
 
     <div class="module-panel" data-panel="m204">
+      <div class="tabs sub-tabs" data-panels=".m204-panel" aria-label="M204 topics">
+        <button class="tab-btn active" data-tab="javascript">React JS</button>
+        <button class="tab-btn" data-tab="react">React</button>
+      </div>
+
+      <div class="m204-panel active" data-panel="javascript">
       <div class="mini-card">
         <div class="mini-top">
           <div class="mini-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg></div>
@@ -1456,20 +1466,37 @@
         <h4>Atelier 1 &mdash; JavaScript</h4>
         <p>JavaScript workshop report.</p>
         <div class="mini-actions">
-          <a class="btn btn-primary btn-sm" href="assets/M204/Rapport%20Atelier%201%20JavaScript.pdf" download="Rapport_Atelier_1_JavaScript.pdf">Download Atelier 1 PDF</a>
+          <a class="btn btn-primary btn-sm" href="assets/M204/reactjs/Rapport%20Atelier%201%20JavaScript.pdf" target="_blank" rel="noopener">Open PDF</a>
+          <a class="btn btn-ghost btn-sm" href="assets/M204/reactjs/Rapport%20Atelier%201%20JavaScript.pdf" download="Rapport_Atelier_1_JavaScript.pdf">Download PDF</a>
         </div>
       </div>
       <div class="mini-card">
         <div class="mini-top"><div class="mini-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg></div><span class="mini-tag mono">JavaScript &middot; M204</span></div>
         <h4>Atelier 2 &mdash; JavaScript</h4>
         <p>JavaScript workshop project.</p>
-        <div class="mini-actions"><a class="btn btn-primary btn-sm" href="https://atelier2jsreact.vercel.app/" target="_blank" rel="noopener">Live Demo <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a></div>
+        <div class="mini-actions"><a class="btn btn-primary btn-sm" href="https://atelier2jsreact.vercel.app/" target="_blank" rel="noopener">Live Demo <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1-2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a></div>
       </div>
       <div class="mini-card">
         <div class="mini-top"><div class="mini-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg></div><span class="mini-tag mono">JavaScript &middot; M204</span></div>
         <h4>Atelier 3 &mdash; JavaScript</h4>
         <p>JavaScript workshop project.</p>
         <div class="mini-actions"><a class="btn btn-primary btn-sm" href="https://quran-inky-gamma.vercel.app/" target="_blank" rel="noopener">Live Demo <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a></div>
+      </div>
+      </div>
+
+      <div class="m204-panel" data-panel="react">
+        <div class="mini-card">
+          <div class="mini-top"><div class="mini-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg></div><span class="mini-tag mono">React &middot; M204</span></div>
+          <h4>Atelier 1 &mdash; FruityApp</h4>
+          <p>React workshop report for the FruityApp project.</p>
+          <div class="mini-actions"><a class="btn btn-primary btn-sm" href="assets/M204/REACT/Atelier%201%20%E2%80%94%20FruityApp%20(React).pdf" target="_blank" rel="noopener">Open PDF</a><a class="btn btn-ghost btn-sm" href="assets/M204/REACT/Atelier%201%20%E2%80%94%20FruityApp%20(React).pdf" download="Atelier_1_FruityApp_React.pdf">Download PDF</a></div>
+        </div>
+        <div class="mini-card">
+          <div class="mini-top"><div class="mini-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg></div><span class="mini-tag mono">React &middot; M204</span></div>
+          <h4>Atelier 2 &mdash; React</h4>
+          <p>React workshop project. Open the deployed version below.</p>
+          <div class="mini-actions"><a class="btn btn-primary btn-sm" href="https://atelier2jsreact.vercel.app/" target="_blank" rel="noopener">Live Demo</a></div>
+        </div>
       </div>
     </div>
 
