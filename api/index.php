@@ -1,10 +1,10 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="en" data-theme="dark">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Ilyas Yekhlef â€” Digital Development Student &amp; Aspiring Full-Stack Web Developer</title>
-<meta name="description" content="Portfolio of Ilyas Yekhlef, a Digital Development student and aspiring full-stack web developer based in Tangier, Morocco â€” web development, databases, cybersecurity and practical projects.">
+<title>Ilyas Yekhlef Ã¢â‚¬â€ Digital Development Student &amp; Aspiring Full-Stack Web Developer</title>
+<meta name="description" content="Portfolio of Ilyas Yekhlef, a Digital Development student and aspiring full-stack web developer based in Tangier, Morocco Ã¢â‚¬â€ web development, databases, cybersecurity and practical projects.">
 <meta name="keywords" content="Ilyas Yekhlef, web developer Morocco, Tangier developer, digital development student, junior web developer, full-stack developer portfolio">
 <meta name="author" content="Ilyas Yekhlef">
 <meta name="robots" content="index, follow">
@@ -12,14 +12,14 @@
 
 <!-- Open Graph -->
 <meta property="og:type" content="website">
-<meta property="og:title" content="Ilyas Yekhlef â€” Digital Development Student &amp; Aspiring Full-Stack Web Developer">
+<meta property="og:title" content="Ilyas Yekhlef Ã¢â‚¬â€ Digital Development Student &amp; Aspiring Full-Stack Web Developer">
 <meta property="og:description" content="Portfolio of Ilyas Yekhlef, a Digital Development student and aspiring full-stack web developer based in Tangier, Morocco.">
-<meta property="og:site_name" content="Ilyas Yekhlef â€” Portfolio">
+<meta property="og:site_name" content="Ilyas Yekhlef Ã¢â‚¬â€ Portfolio">
 <meta property="og:locale" content="en_US">
 
 <!-- Twitter Card -->
 <meta name="twitter:card" content="summary">
-<meta name="twitter:title" content="Ilyas Yekhlef â€” Digital Development Student &amp; Aspiring Full-Stack Web Developer">
+<meta name="twitter:title" content="Ilyas Yekhlef Ã¢â‚¬â€ Digital Development Student &amp; Aspiring Full-Stack Web Developer">
 <meta name="twitter:description" content="Portfolio of Ilyas Yekhlef, a Digital Development student and aspiring full-stack web developer based in Tangier, Morocco.">
 
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23000'/%3E%3Ctext x='32' y='42' font-family='monospace' font-size='26' font-weight='700' fill='white' text-anchor='middle'%3EIY%3C/text%3E%3C/svg%3E">
@@ -525,7 +525,7 @@
   .tag{font-size:.75rem;padding:.32rem .7rem;border-radius:7px;background:var(--surface-strong);border:1px solid var(--border);color:var(--text-muted)}
   .feature-list{display:grid;grid-template-columns:1fr 1fr;gap:.4rem .8rem;margin-top:.6rem}
   .feature-list li{font-size:.83rem;color:var(--text-muted);display:flex;gap:.5rem;align-items:flex-start}
-  .feature-list li::before{content:"â€”";color:var(--text-faint);flex-shrink:0}
+  .feature-list li::before{content:"Ã¢â‚¬â€";color:var(--text-faint);flex-shrink:0}
 
   /* ============ MINI PROJECTS ============ */
   .mini-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem}
@@ -890,7 +890,7 @@
         <div class="terminal reveal" style="margin-top:1.3rem">
           <div class="terminal-bar">
             <span></span><span></span><span></span>
-            <span class="terminal-title">ilyas@dev â€” zsh</span>
+            <span class="terminal-title">ilyas@dev Ã¢â‚¬â€ zsh</span>
           </div>
           <div class="terminal-body" id="terminalBody"></div>
         </div>
@@ -905,7 +905,7 @@
     <div class="section-head reveal">
       <div class="section-tag">Services</div>
       <h2>What I can help with</h2>
-      <p>As a student building real projects, here's where I can already contribute â€” and what I'm actively growing into.</p>
+      <p>As a student building real projects, here's where I can already contribute Ã¢â‚¬â€ and what I'm actively growing into.</p>
     </div>
 
     <div class="mini-grid reveal-stagger reveal">
@@ -921,7 +921,7 @@
           <div class="mini-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg></div>
         </div>
         <h4>Front-End Development</h4>
-        <p>HTML, CSS and JavaScript interfaces â€” from static pages to interactive components.</p>
+        <p>HTML, CSS and JavaScript interfaces Ã¢â‚¬â€ from static pages to interactive components.</p>
       </div>
       <div class="mini-card">
         <div class="mini-top">
@@ -954,7 +954,7 @@
     <div class="section-head reveal">
       <div class="section-tag">Skills</div>
       <h2>What I work with</h2>
-      <p>I'm presenting my current level honestly â€” I'm a student continuously improving, not claiming expert status.</p>
+      <p>I'm presenting my current level honestly Ã¢â‚¬â€ I'm a student continuously improving, not claiming expert status.</p>
     </div>
 
     <div class="tabs reveal" data-panels=".skills-panel">
@@ -1026,7 +1026,7 @@
         <div class="project-icon">
           <svg viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v20M12 2l5 5-5 5M8 12l-4 4 4 4M17 12l-2-2"/></svg>
         </div>
-        <div class="project-cat mono">IoT Â· Mobile Technology Â· Entrepreneurship</div>
+        <div class="project-cat mono">IoT Ã‚Â· Mobile Technology Ã‚Â· Entrepreneurship</div>
         <h3>KagiTech / Key Tracker</h3>
         <p>A smart Bluetooth key-tracking concept designed to help users quickly locate lost keys and everyday objects, combining a small Bluetooth tracker with a smartphone application.</p>
         <div class="tag-row">
@@ -1073,7 +1073,7 @@
         <div class="project-icon">
           <svg viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14a9 3 0 0 0 18 0V5M3 12a9 3 0 0 0 18 0"/></svg>
         </div>
-        <div class="project-cat mono">Database Â· PHP Â· SQL</div>
+        <div class="project-cat mono">Database Ã‚Â· PHP Ã‚Â· SQL</div>
         <h3>Car Management / Parc Auto</h3>
         <p>A database management project designed to manage vehicles, drivers, accidents, technical inspections and fuel consumption.</p>
         <div class="tag-row">
@@ -1139,7 +1139,7 @@
           <span class="mini-tag mono">UML &middot; Class Diagram</span>
         </div>
         <h4>School Management &mdash; Class Diagram</h4>
-        <p>Models a school's structure: Ã‰cole, DÃ©partement, Enseignant, Ã‰tudiant, MatiÃ¨re, Note and Salle, with operations like calculerMoyenneGenerale to compute student averages.</p>
+        <p>Models a school's structure: Ãƒâ€°cole, DÃƒÂ©partement, Enseignant, Ãƒâ€°tudiant, MatiÃƒÂ¨re, Note and Salle, with operations like calculerMoyenneGenerale to compute student averages.</p>
         <a class="btn btn-ghost btn-sm" style="margin-top:.9rem" href="assets/M201/diagramdeclassecole.mdj" download="diagramdeclassecole.mdj">Download .mdj</a>
       </div>
 
@@ -1149,7 +1149,7 @@
           <span class="mini-tag mono">UML &middot; Class Diagram</span>
         </div>
         <h4>Project &amp; Task Manager &mdash; Class Diagram</h4>
-        <p>Models a small dev-tools platform: DÃ©veloppeur, Projet, TÃ¢che, an IDE and a participation relationship, with operations for creating, assigning and updating tasks.</p>
+        <p>Models a small dev-tools platform: DÃƒÂ©veloppeur, Projet, TÃƒÂ¢che, an IDE and a participation relationship, with operations for creating, assigning and updating tasks.</p>
         <a class="btn btn-ghost btn-sm" style="margin-top:.9rem" href="assets/M201/diagramdeclasswebsite.mdj" download="diagramdeclasswebsite.mdj">Download .mdj</a>
       </div>
 
@@ -1291,8 +1291,8 @@
       </div>
       <div class="mini-card">
         <div class="mini-image tall duo">
-          <a href="assets/M202/atelier3_git_page1.jpg" target="_blank" rel="noopener" aria-label="Open Atelier 3 photo 1 full size"><img src="assets/M202/atelier3_git_page1.jpg" alt="Atelier 3 — Git basics, page 1" loading="lazy"></a>
-          <a href="assets/M202/atelier3_git_page2.jpg" target="_blank" rel="noopener" aria-label="Open Atelier 3 photo 2 full size"><img src="assets/M202/atelier3_git_page2.jpg" alt="Atelier 3 — Git basics, page 2" loading="lazy"></a>
+          <a href="assets/M202/atelier3_git_page1.jpg" target="_blank" rel="noopener" aria-label="Open Atelier 3 photo 1 full size"><img src="assets/M202/atelier3_git_page1.jpg" alt="Atelier 3 â€” Git basics, page 1" loading="lazy"></a>
+          <a href="assets/M202/atelier3_git_page2.jpg" target="_blank" rel="noopener" aria-label="Open Atelier 3 photo 2 full size"><img src="assets/M202/atelier3_git_page2.jpg" alt="Atelier 3 â€” Git basics, page 2" loading="lazy"></a>
         </div>
         <span class="mini-tag mono">Git &middot; M202</span>
         <h4>Atelier 3 &mdash; Git Basics</h4>
@@ -1306,8 +1306,8 @@
       </div>
       <div class="mini-card">
         <div class="mini-image tall duo">
-          <a href="assets/M202/atelier4_git_github_page1.jpg" target="_blank" rel="noopener" aria-label="Open Atelier 4 photo 1 full size"><img src="assets/M202/atelier4_git_github_page1.jpg" alt="Atelier 4 — collaborative GitHub report, page 1" loading="lazy"></a>
-          <a href="assets/M202/atelier4_git_github_page2.jpg" target="_blank" rel="noopener" aria-label="Open Atelier 4 photo 2 full size"><img src="assets/M202/atelier4_git_github_page2.jpg" alt="Atelier 4 — collaborative GitHub report, page 2" loading="lazy"></a>
+          <a href="assets/M202/atelier4_git_github_page1.jpg" target="_blank" rel="noopener" aria-label="Open Atelier 4 photo 1 full size"><img src="assets/M202/atelier4_git_github_page1.jpg" alt="Atelier 4 â€” collaborative GitHub report, page 1" loading="lazy"></a>
+          <a href="assets/M202/atelier4_git_github_page2.jpg" target="_blank" rel="noopener" aria-label="Open Atelier 4 photo 2 full size"><img src="assets/M202/atelier4_git_github_page2.jpg" alt="Atelier 4 â€” collaborative GitHub report, page 2" loading="lazy"></a>
         </div>
         <span class="mini-tag mono">Git &middot; GitHub &middot; M202</span>
         <h4>Atelier 4 &mdash; GitHub Collaboration</h4>
@@ -1495,7 +1495,7 @@
           <div class="mini-top"><div class="mini-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg></div><span class="mini-tag mono">React &middot; M204</span></div>
           <h4>Atelier 2 &mdash; React</h4>
           <p>React workshop project. Open the deployed version below.</p>
-          <div class="mini-actions"><a class="btn btn-primary btn-sm" href="https://atelier2jsreact.vercel.app/" target="_blank" rel="noopener">Live Demo</a></div>
+          <div class="mini-actions"><a class="btn btn-primary btn-sm" href="https://atelier2react-11b5f5.gitlab.io/" target="_blank" rel="noopener">Live Demo</a></div>
         </div>
       </div>
     </div>
@@ -1580,27 +1580,27 @@
 
     <div class="timeline reveal">
       <div class="tl-item">
-        <div class="tl-num">01 â€” Discover</div>
+        <div class="tl-num">01 Ã¢â‚¬â€ Discover</div>
         <h3>Started learning digital development</h3>
         <p>My first steps into the world of programming and web development.</p>
       </div>
       <div class="tl-item">
-        <div class="tl-num">02 â€” Build</div>
+        <div class="tl-num">02 Ã¢â‚¬â€ Build</div>
         <h3>Created practical projects</h3>
         <p>Built projects using HTML, CSS, JavaScript, PHP, Python and SQL.</p>
       </div>
       <div class="tl-item">
-        <div class="tl-num">03 â€” Explore</div>
+        <div class="tl-num">03 Ã¢â‚¬â€ Explore</div>
         <h3>Broadened my focus</h3>
         <p>Started exploring databases, cybersecurity and entrepreneurship.</p>
       </div>
       <div class="tl-item">
-        <div class="tl-num">04 â€” Improve</div>
+        <div class="tl-num">04 Ã¢â‚¬â€ Improve</div>
         <h3>Sharpening the fundamentals</h3>
         <p>Continuously improving my programming and problem-solving skills.</p>
       </div>
       <div class="tl-item future">
-        <div class="tl-num">05 â€” Future</div>
+        <div class="tl-num">05 Ã¢â‚¬â€ Future</div>
         <h3>Become a professional developer</h3>
         <p>Become a full-stack/web developer and build useful digital products.</p>
       </div>
@@ -1702,7 +1702,7 @@
       <div class="footer-brand">Ilyas Yekhlef</div>
       <div class="footer-role">Digital Development Student | Aspiring Web Developer</div>
     </div>
-    <div class="footer-copy">Â© 2026 Ilyas Yekhlef. All rights reserved.</div>
+    <div class="footer-copy">Ã‚Â© 2026 Ilyas Yekhlef. All rights reserved.</div>
   </div>
 </footer>
 
@@ -2002,7 +2002,7 @@
       clearInterval(typing);
       submitLabel.textContent = 'Send Message';
       submitBtn.disabled = false;
-      formMsg.textContent = "Thanks for reaching out â€” I'll get back to you soon. (Connect this form to an email service or backend to receive real messages.)";
+      formMsg.textContent = "Thanks for reaching out Ã¢â‚¬â€ I'll get back to you soon. (Connect this form to an email service or backend to receive real messages.)";
       formMsg.className = 'form-msg show ok';
       form.reset();
     }, 1100);
