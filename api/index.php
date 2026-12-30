@@ -1089,6 +1089,19 @@
 
       <article class="project-card reveal">
         <div class="project-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 3 7l9 5 9-5-9-5Z"/><path d="m3 12 9 5 9-5M3 17l9 5 9-5"/></svg>
+        </div>
+        <div class="project-cat mono">M204 · React.js</div>
+        <h3>Atelier 3 — React</h3>
+        <p>A React workshop project built as part of the M204 module.</p>
+        <div class="tag-row">
+          <span class="tag">React</span><span class="tag">JavaScript</span><span class="tag">M204</span>
+        </div>
+        <a class="btn btn-ghost btn-sm" href="https://atelier3react-d7d88b.gitlab.io" target="_blank" rel="noopener noreferrer" aria-label="Open Atelier 3 React live demo">View Live Demo <span aria-hidden="true">↗</span></a>
+      </article>
+
+      <article class="project-card reveal">
+        <div class="project-icon">
           <svg viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round"><polyline points="4 17 10 11 4 5"/><line x1="12" y1="19" x2="20" y2="19"/></svg>
         </div>
         <div class="project-cat mono">Programming</div>
@@ -1496,6 +1509,18 @@
           <h4>Atelier 2 &mdash; React</h4>
           <p>React workshop project. Open the deployed version below.</p>
           <div class="mini-actions"><a class="btn btn-primary btn-sm" href="https://atelier2react-11b5f5.gitlab.io/" target="_blank" rel="noopener">Live Demo</a></div>
+        </div>
+        <div class="mini-card">
+          <div class="mini-top"><div class="mini-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg></div><span class="mini-tag mono">React &middot; M204</span></div>
+          <h4>Atelier 4 &mdash; React</h4>
+          <p>React workshop project. Open the deployed version below.</p>
+          <div class="mini-actions"><a class="btn btn-primary btn-sm" href="https://atelier4react-df7360.gitlab.io" target="_blank" rel="noopener noreferrer" aria-label="Open Atelier 4 React live demo">Live Demo</a></div>
+        </div>
+        <div class="mini-card">
+          <div class="mini-top"><div class="mini-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg></div><span class="mini-tag mono">React &middot; M204</span></div>
+          <h4>Atelier 5 &mdash; React</h4>
+          <p>React workshop project. Open the deployed version below.</p>
+          <div class="mini-actions"><a class="btn btn-primary btn-sm" href="https://atelier5react.vercel.app" target="_blank" rel="noopener noreferrer" aria-label="Open Atelier 5 React live demo">Live Demo <span aria-hidden="true">↗</span></a></div>
         </div>
       </div>
     </div>
